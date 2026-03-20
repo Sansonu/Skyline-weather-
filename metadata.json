@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Skyline Weather",
+  "description": "A premium, atmospheric weather experience with AI-driven daily insights and high-end editorial design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
